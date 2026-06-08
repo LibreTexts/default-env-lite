@@ -1,0 +1,4 @@
+# Minimal apt set for the lite image. Keep this short -- every package here
+# costs pull-time on every thebe cold start.
+nano
+pandoc

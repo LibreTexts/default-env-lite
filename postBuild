@@ -1,0 +1,5 @@
+#!/bin/bash -e
+
+# Pre-warm caches so the first thebe cell execution doesn't pay these costs.
+# matplotlib's font cache build is the big one (~3-5s on first import).
+python -c "import matplotlib.pyplot, numpy, pandas, scipy" >/dev/null 2>&1 || true
